@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T03:47+05:00",
+  "updated_at": "2026-12-07T03:55+05:00",
   "price_date": "2026-12-04",
   "universe": "KMIALLSHR",
   "market": {
@@ -52,11 +52,11 @@
       "technical_score": 70.0,
       "retail_trap": false,
       "conviction_score": 70.0,
-      "pe": 3.1013827,
+      "pe": 3.1659946,
       "dividend_yield": 4599.413461538462,
       "fundamental_status": "LIVE",
       "value_pass": false,
-      "value_score": 82.76,
+      "value_score": 81.61,
       "income_score": 14.94,
       "momentum_score": 68.97,
       "toxic": false,
@@ -494,11 +494,11 @@
       "technical_score": 70.0,
       "retail_trap": false,
       "conviction_score": 70.0,
-      "pe": 3.1013827,
+      "pe": 3.1659946,
       "dividend_yield": 4599.413461538462,
       "fundamental_status": "LIVE",
       "value_pass": false,
-      "value_score": 82.76,
+      "value_score": 81.61,
       "income_score": 14.94,
       "momentum_score": 68.97,
       "toxic": false,
@@ -912,44 +912,50 @@
       "symbol": "FABL",
       "action": "WATCH",
       "score": 70.0,
-      "reason": "FABL shows RSI breakout and trades near support with P/E of 3.10, but lacks fresh catalyst and confirmation volume.",
-      "research_priority": "Medium",
-      "news_evidence": [],
-      "risk": "Volume contraction (40.88% below average) and closing below EMA 20 (93.66) signal lack of active institutional buying.",
+      "reason": "P/E of 3.17 and RSI breakout signal near support, but overall market weakness and lower volume warrant observation rather than immediate aggressive buying.",
+      "research_priority": "High",
+      "news_evidence": [
+        {
+          "source": "Dawn Business",
+          "title": "Equities shed 3,875 points amid panic selling",
+          "url": "https://www.dawn.com/news/2049317/equities-shed-3875-points-amid-panic-selling"
+        }
+      ],
+      "risk": "Contagion risk across commercial banking sector sentiment following US regulatory scrutiny over UBL.",
       "selection_checks": [
         {
           "question": "Is the price/volume move confirmed?",
-          "answer": "Negative; volume is 40.88% below the 20-day average (today: 269219.0 shares; average: 430505.1 shares).",
+          "answer": "Negative. Volume is 40.88% below the 20-day average (today: 269219.0 shares; average: 430505.1 shares).",
           "status": "negative"
         },
         {
           "question": "Is there relevant fresh news or an event?",
-          "answer": "No symbol-specific corporate announcements or disclosures provided in fresh news feeds.",
-          "status": "unverified"
+          "answer": "Confirmed banking sector headline risk concerning US FinCEN scrutiny of peer bank UBL.",
+          "status": "confirmed"
         },
         {
           "question": "Does the company have real business exposure?",
-          "answer": "Operational banking entity with live fundamental P/E of 3.10.",
+          "answer": "Confirmed commercial banking operations in Pakistan.",
           "status": "confirmed"
         },
         {
           "question": "Are fundamentals, valuation, and cash flow acceptable?",
-          "answer": "Confirmed; attractive valuation with P/E of 3.10 and value score of 82.76.",
+          "answer": "Confirmed low valuation with reported P/E of 3.17.",
           "status": "confirmed"
         },
         {
           "question": "Is liquidity sufficient for a PSX swing trade?",
-          "answer": "Confirmed; traded 269,219 shares against 20-day average of 430,505.1 shares.",
+          "answer": "Confirmed average daily volume of 430,505 shares provides adequate swing trade liquidity.",
           "status": "confirmed"
         },
         {
           "question": "What is the strongest risk or counterargument?",
-          "answer": "Daily close of 93.60 is below EMA 20 (93.66) and weekly trend is negative.",
+          "answer": "Sector-wide institutional de-risking in commercial banks could breach support.",
           "status": "confirmed"
         },
         {
           "question": "What evidence would invalidate this priority?",
-          "answer": "A breakdown below key support and EMA 100 level of 91.29 on expanding volume.",
+          "answer": "A daily close below the key EMA 200 support (93.28) on elevated selling volume.",
           "status": "confirmed"
         }
       ]
@@ -958,44 +964,50 @@
       "symbol": "KOHE",
       "action": "WATCH",
       "score": 70.0,
-      "reason": "KOHE displays an RSI breakout and trades near support with P/E of 5.74, but volume is critically dry.",
-      "research_priority": "Low",
-      "news_evidence": [],
-      "risk": "Extremely low liquidity with volume ratio of 0.21 limits quick order execution without slippage.",
+      "reason": "Maintains solid value score (74.71) and low P/E (5.74) near support, but volume participation is severely dried up at 20.66% of normal volume.",
+      "research_priority": "Medium",
+      "news_evidence": [
+        {
+          "source": "Dawn Business",
+          "title": "Equities shed 3,875 points amid panic selling",
+          "url": "https://www.dawn.com/news/2049317/equities-shed-3875-points-amid-panic-selling"
+        }
+      ],
+      "risk": "Illiquidity trap during broader market correction with volume today at only 41,867 shares.",
       "selection_checks": [
         {
           "question": "Is the price/volume move confirmed?",
-          "answer": "Negative; volume is 79.34% below the 20-day average (today: 41867.0 shares; average: 182009.9 shares).",
+          "answer": "Negative. Volume is 79.34% below the 20-day average (today: 41867.0 shares; average: 182009.9 shares).",
           "status": "negative"
         },
         {
           "question": "Is there relevant fresh news or an event?",
-          "answer": "No company-specific catalyst or corporate disclosure reported.",
+          "answer": "Unverified; no specific material public disclosure in supplied reports.",
           "status": "unverified"
         },
         {
           "question": "Does the company have real business exposure?",
-          "answer": "Active PSX listed entity with live fundamental valuation tracking.",
+          "answer": "Confirmed listed operations on PSX.",
           "status": "confirmed"
         },
         {
           "question": "Are fundamentals, valuation, and cash flow acceptable?",
-          "answer": "P/E is 5.74 with a value score of 74.71, though momentum score remains weak at 37.93.",
+          "answer": "Confirmed low P/E of 5.74 and value score of 74.71.",
           "status": "confirmed"
         },
         {
           "question": "Is liquidity sufficient for a PSX swing trade?",
-          "answer": "Negative; current session volume of only 41,867 shares poses significant liquidity constraints.",
+          "answer": "Negative; thin volume of 41,867 shares increases execution slippage risk.",
           "status": "negative"
         },
         {
           "question": "What is the strongest risk or counterargument?",
-          "answer": "Price closed below EMA 20 (15.48) and EMA 200 (15.64) with negative 12-week RoC (-4.56%).",
+          "answer": "Severe volume contraction prevents clean exit during downside continuation.",
           "status": "confirmed"
         },
         {
           "question": "What evidence would invalidate this priority?",
-          "answer": "Sustained trading below 15.00 support level or failure to cross above EMA 20 of 15.48.",
+          "answer": "Closing price breaking below 14.50 or sustained negative trading below 15.00.",
           "status": "confirmed"
         }
       ]
@@ -1018,23 +1030,29 @@
       "symbol": "FABL",
       "final_ai_score": 70.0,
       "briefing": {
-        "\u0679\u0627\u0631\u06af\u0679 \u0627\u0648\u0631 \u0679\u0627\u0626\u0645 \u0641\u0631\u06cc\u0645": "\u0679\u0627\u0626\u0645 \u0641\u0631\u06cc\u0645 2 \u0633\u06d2 20 \u06a9\u0627\u0631\u0648\u0628\u0627\u0631\u06cc \u062f\u0646 \u06c1\u06d2\u06d4 \u0645\u0648\u062c\u0648\u062f\u06c1 \u0642\u06cc\u0645\u062a 93.60 \u0631\u0648\u067e\u06d2 \u06c1\u06d2\u06d4 \u0679\u06cc\u06a9 \u067e\u0631\u0627\u0641\u0679 97.78 \u0631\u0648\u067e\u06d2 (\u0642\u0631\u06cc\u0628\u06cc \u0631\u06cc\u0632\u0633\u0679\u0646\u0633) \u0627\u0648\u0631 \u0627\u0633\u0679\u0627\u067e \u0644\u0627\u0633 91.29 \u0631\u0648\u067e\u06d2 (EMA 100 \u0633\u067e\u0648\u0631\u0679) \u067e\u0631 \u0645\u062a\u0639\u06cc\u0646 \u06a9\u06cc\u0627 \u06af\u06cc\u0627 \u06c1\u06d2\u06d4",
-        "\u0628\u0646\u06cc\u0627\u062f\u06cc \u0645\u0636\u0628\u0648\u0637\u06cc \u0627\u0648\u0631 \u062a\u062d\u0641\u0638": "\u06a9\u0645\u067e\u0646\u06cc \u06a9\u0627 P/E \u0645\u0644\u0679\u06cc\u067e\u0644 3.10 \u0627\u0648\u0631 \u0648\u06cc\u0644\u06cc\u0648 \u0627\u0633\u06a9\u0648\u0631 82.76 \u06c1\u06d2\u060c \u062c\u0648 \u0645\u0636\u0628\u0648\u0637 \u0628\u0646\u06cc\u0627\u062f\u06cc \u0648\u06cc\u0644\u06cc\u0648 \u0627\u06cc\u0634\u0646 \u06a9\u0648 \u0638\u0627\u06c1\u0631 \u06a9\u0631\u062a\u0627 \u06c1\u06d2\u06d4",
-        "\u062a\u06a9\u0646\u06cc\u06a9\u06cc \u0628\u0631\u06cc\u06a9 \u0622\u0624\u0679": "\u062a\u06a9\u0646\u06cc\u06a9\u06cc \u0633\u0637\u062d \u067e\u0631 RSI \u0628\u0631\u06cc\u06a9 \u0622\u0624\u0679 \u06a9\u0646\u0641\u0631\u0645 \u06c1\u06d2 \u0627\u0648\u0631 \u0627\u0633\u0679\u0627\u06a9 \u0633\u067e\u0648\u0631\u0679 \u06a9\u06d2 \u0642\u0631\u06cc\u0628 \u06c1\u06d2\u060c \u0627\u0644\u0628\u062a\u06c1 \u0642\u06cc\u0645\u062a EMA 20 (93.66) \u0633\u06d2 \u0645\u0639\u0645\u0648\u0644\u06cc \u0646\u06cc\u0686\u06d2 93.60 \u067e\u0631 \u0628\u0646\u062f \u06c1\u0648\u0626\u06cc\u06d4",
-        "\u062d\u0642\u06cc\u0642\u06cc \u0628\u0627\u0626\u0646\u06af \u0628\u0645\u0642\u0627\u0628\u0644\u06c1 \u0641\u06cc\u06a9 \u0628\u0627\u0626\u0646\u06af": "Volume is 40.88% below the 20-day average (today: 269219.0 shares; average: 430505.1 shares). \u06a9\u0645 \u0648\u0627\u0644\u06cc\u0648\u0645 \u06a9\u06cc \u0648\u062c\u06c1 \u0633\u06d2 \u062d\u0642\u06cc\u0642\u06cc \u0628\u0627\u0626\u0646\u06af \u06a9\u06cc \u062a\u0635\u062f\u06cc\u0642 \u0627\u0628\u06be\u06cc \u0627\u062f\u06be\u0648\u0631\u06cc \u06c1\u06d2\u06d4",
-        "\u0645\u0644\u06a9\u06cc \u0648 \u0639\u0627\u0644\u0645\u06cc \u0645\u0639\u0627\u0634\u06cc \u0645\u062d\u0631\u06a9\u0627\u062a": "\u0645\u0644\u06a9\u06cc \u0645\u0627\u0631\u06a9\u06cc\u0679 \u0645\u06cc\u06ba \u0627\u0641\u0631\u0627\u0637 \u0632\u0631 \u06a9\u06d2 \u062f\u0628\u0627\u0624 \u0627\u0648\u0631 \u0633\u0648\u0646\u06d2 \u06a9\u06cc \u0642\u06cc\u0645\u062a\u0648\u06ba \u0645\u06cc\u06ba \u0627\u0636\u0627\u0641\u06d2 \u06a9\u06d2 \u062f\u0648\u0631\u0627\u0646 \u0628\u06cc\u0646\u06a9\u0646\u06af \u0633\u06cc\u06a9\u0679\u0631 \u067e\u0631 \u0645\u0627\u0631\u062c\u0646\u0632 \u06a9\u06d2 \u062d\u0648\u0627\u0644\u06d2 \u0633\u06d2 \u0645\u0644\u0627 \u062c\u0644\u0627 \u062a\u0627\u062b\u0631 \u06c1\u06d2\u06d4",
-        "\u0633\u067e\u0644\u0627\u0626\u06cc \u0686\u06cc\u0646 \u0645\u06cc\u06ba \u0645\u0642\u0627\u0645 \u0627\u0648\u0631 \u0627\u0635\u0644 \u0631\u06a9\u0627\u0648\u0679": "\u0645\u0627\u0644\u06cc\u0627\u062a\u06cc \u0634\u0639\u0628\u06d2 \u06a9\u06d2 \u0644\u06cc\u06d2 \u0633\u067e\u0644\u0627\u0626\u06cc \u0686\u06cc\u0646 \u0644\u0627\u06af\u0648 \u0646\u06c1\u06cc\u06ba \u06c1\u0648\u062a\u06cc (not applicable)\u06d4",
-        "\u062b\u0628\u0648\u062a \u0627\u0648\u0631 \u0627\u06af\u0644\u0627 \u0686\u06cc\u06a9": "\u0627\u06af\u0644\u0627 \u0686\u06cc\u06a9 EMA 20 \u06cc\u0639\u0646\u06cc 93.66 \u0633\u06d2 \u0627\u0648\u067e\u0631 \u0648\u0627\u0644\u06cc\u0648\u0645 \u06a9\u06d2 \u0633\u0627\u062a\u06be \u0628\u0646\u062f\u0634 \u0627\u0648\u0631 \u0622\u0641\u06cc\u0634\u0644 \u0628\u0648\u0631\u0688 \u0645\u06cc\u0679\u0646\u06af \u06a9\u06d2 \u0627\u0639\u0644\u0627\u0646\u0627\u062a \u06a9\u06cc \u062a\u0635\u062f\u06cc\u0642 \u06c1\u06d2\u06d4",
-        "\u0645\u062e\u0627\u0644\u0641 \u062f\u0644\u06cc\u0644 \u0627\u0648\u0631 \u0641\u06cc\u0635\u0644\u06c1 \u0628\u062f\u0644\u0646\u06d2 \u06a9\u06cc \u0634\u0631\u0637": "\u0627\u06af\u0631 \u0642\u06cc\u0645\u062a 91.29 \u0631\u0648\u067e\u06d2 \u06a9\u06d2 \u0627\u0633\u0679\u0627\u067e \u0644\u0627\u0633 \u06a9\u0648 \u062a\u0648\u0691 \u06a9\u0631 \u0646\u06cc\u0686\u06d2 \u062c\u0627\u062a\u06cc \u06c1\u06d2 \u062a\u0648 \u0631\u06cc\u0633\u0631\u0686 \u062a\u0631\u062c\u06cc\u062d \u0641\u0648\u0631\u06cc \u0637\u0648\u0631 \u067e\u0631 \u0645\u0646\u0633\u0648\u062e \u06c1\u0648 \u062c\u0627\u0626\u06d2 \u06af\u06cc\u06d4"
+        "\u0679\u0627\u0631\u06af\u0679 \u0627\u0648\u0631 \u0679\u0627\u0626\u0645 \u0641\u0631\u06cc\u0645": "\u0679\u0627\u0626\u0645 \u0641\u0631\u06cc\u0645 2 \u0633\u06d2 20 \u062f\u0646 \u06c1\u06d2\u06d4 \u0641\u06cc \u0627\u0644\u062d\u0627\u0644 \u0646\u0626\u06cc \u062e\u0631\u06cc\u062f\u0627\u0631\u06cc \u06a9\u06d2 \u0628\u062c\u0627\u0626\u06d2 \u0648\u0627\u0686 \u0644\u0633\u0679 \u0645\u06cc\u06ba \u0631\u06a9\u06be\u0646\u0627 \u0645\u0648\u0632\u0648\u06ba \u06c1\u06d2 \u062c\u0628 \u062a\u06a9 \u06a9\u06c1 \u0648\u0627\u0644\u06cc\u0648\u0645 \u062a\u0635\u062f\u06cc\u0642 \u0646\u06c1 \u06a9\u0631\u06d2\u06d4",
+        "\u0628\u0646\u06cc\u0627\u062f\u06cc \u0645\u0636\u0628\u0648\u0637\u06cc \u0627\u0648\u0631 \u062a\u062d\u0641\u0638": "\u0627\u0633\u0679\u0627\u06a9 \u06a9\u06cc \u067e\u06cc \u0627\u06cc (P/E) 3.17 \u06c1\u06d2 \u062c\u0648 \u0628\u0646\u06cc\u0627\u062f\u06cc \u0637\u0648\u0631 \u067e\u0631 \u067e\u0631\u06a9\u0634\u0634 \u0648\u06cc\u0644\u06cc\u0648 \u0627\u06cc\u0634\u0646 \u0641\u0631\u0627\u06c1\u0645 \u06a9\u0631\u062a\u06cc \u06c1\u06d2\u06d4",
+        "\u062a\u06a9\u0646\u06cc\u06a9\u06cc \u0628\u0631\u06cc\u06a9 \u0622\u0624\u0679": "\u0622\u0631 \u0627\u06cc\u0633 \u0622\u0626\u06cc (RSI) \u0628\u0631\u06cc\u06a9 \u0622\u0624\u0679 \u06a9\u0627 \u0627\u0628\u062a\u062f\u0627\u0626\u06cc \u0627\u0634\u0627\u0631\u06c1 \u0645\u0648\u062c\u0648\u062f \u06c1\u06d2 \u062c\u0628\u06a9\u06c1 \u0642\u06cc\u0645\u062a 93.60 \u067e\u0631 \u0627\u06c1\u0645 \u0633\u067e\u0648\u0631\u0679 \u06a9\u06d2 \u0642\u0631\u06cc\u0628 \u06a9\u06be\u0691\u06cc \u06c1\u06d2\u06d4",
+        "\u062d\u0642\u06cc\u0642\u06cc \u0628\u0627\u0626\u0646\u06af \u0628\u0645\u0642\u0627\u0628\u0644\u06c1 \u0641\u06cc\u06a9 \u0628\u0627\u0626\u0646\u06af": "Volume is 40.88% below the 20-day average (today: 269219.0 shares; average: 430505.1 shares)\u06d4 \u06a9\u0645 \u0648\u0627\u0644\u06cc\u0648\u0645 \u06a9\u06cc \u0648\u062c\u06c1 \u0633\u06d2 \u062d\u0642\u06cc\u0642\u06cc \u0628\u0627\u0626\u0646\u06af \u06a9\u06cc \u062a\u0635\u062f\u06cc\u0642 \u0627\u0628\u06be\u06cc \u0628\u0627\u0642\u06cc \u06c1\u06d2\u06d4",
+        "\u0645\u0644\u06a9\u06cc \u0648 \u0639\u0627\u0644\u0645\u06cc \u0645\u0639\u0627\u0634\u06cc \u0645\u062d\u0631\u06a9\u0627\u062a": "\u0628\u06cc\u0646\u06a9\u0646\u06af \u0633\u06cc\u06a9\u0679\u0631 \u067e\u0631 \u06cc\u0648 \u0628\u06cc \u0627\u06cc\u0644 \u06a9\u06d2 \u0627\u0645\u0631\u06cc\u06a9\u06cc \u0631\u06cc\u06af\u0648\u0644\u06cc\u0679\u0631\u06cc \u062c\u0627\u0626\u0632\u06d2 \u06a9\u06d2 \u0628\u0627\u0639\u062b \u0627\u0646\u0688\u06cc\u06a9\u0633 \u0645\u06cc\u06ba \u0645\u062c\u0645\u0648\u0639\u06cc \u0637\u0648\u0631 \u067e\u0631 \u0634\u062f\u06cc\u062f \u062f\u0628\u0627\u0624 \u06c1\u06d2\u06d4",
+        "\u0633\u067e\u0644\u0627\u0626\u06cc \u0686\u06cc\u0646 \u0645\u06cc\u06ba \u0645\u0642\u0627\u0645 \u0627\u0648\u0631 \u0627\u0635\u0644 \u0631\u06a9\u0627\u0648\u0679": "\u0628\u06cc\u0646\u06a9\u0646\u06af \u0633\u06cc\u06a9\u0679\u0631 \u0633\u06d2 \u0648\u0627\u0628\u0633\u062a\u06c1 \u06c1\u0648\u0646\u06d2 \u06a9\u06d2 \u0633\u0628\u0628 \u0633\u067e\u0644\u0627\u0626\u06cc \u0686\u06cc\u0646 \u0644\u0627\u06af\u0648 \u0646\u06c1\u06cc\u06ba \u06c1\u0648\u062a\u06cc (Not applicable)\u06d4",
+        "\u062b\u0628\u0648\u062a \u0627\u0648\u0631 \u0627\u06af\u0644\u0627 \u0686\u06cc\u06a9": "\u0627\u06af\u0644\u0627 \u0686\u06cc\u06a9 \u0648\u0627\u0644\u06cc\u0648\u0645 \u0645\u06cc\u06ba \u0648\u0627\u0636\u062d \u0627\u0636\u0627\u0641\u06c1 \u0627\u0648\u0631 \u0642\u06cc\u0645\u062a \u06a9\u0627 93.66 (EMA 20) \u0633\u06d2 \u0627\u0648\u067e\u0631 \u0645\u0633\u062a\u062d\u06a9\u0645 \u0628\u0646\u062f \u06c1\u0648\u0646\u0627 \u06c1\u06d2\u06d4",
+        "\u0645\u062e\u0627\u0644\u0641 \u062f\u0644\u06cc\u0644 \u0627\u0648\u0631 \u0641\u06cc\u0635\u0644\u06c1 \u0628\u062f\u0644\u0646\u06d2 \u06a9\u06cc \u0634\u0631\u0637": "\u0627\u06af\u0631 \u0642\u06cc\u0645\u062a 93.28 \u06a9\u06d2 \u0627\u0633\u0679\u0627\u067e \u0644\u0627\u0633 \u0644\u06cc\u0648\u0644 \u0633\u06d2 \u0646\u06cc\u0686\u06d2 \u0628\u0646\u062f \u06c1\u0648\u062a\u06cc \u06c1\u06d2 \u062a\u0648 \u062a\u0631\u062c\u06cc\u062d \u0645\u0646\u0633\u0648\u062e \u06a9\u0631 \u062f\u06cc \u062c\u0627\u0626\u06d2 \u06af\u06cc\u06d4"
       },
       "evidence": {
-        "volume_ratio": 0.591,
+        "volume_ratio": 0.5912,
         "volume_average_shares": 430505.1,
         "volume_today_shares": 269219.0,
-        "stop_loss": 91.29,
-        "take_profit": 97.78,
+        "stop_loss": 93.28,
+        "take_profit": 98.0,
         "holding_days": "2-20",
-        "sources": []
+        "sources": [
+          {
+            "title": "Equities shed 3,875 points amid panic selling",
+            "url": "https://www.dawn.com/news/2049317/equities-shed-3875-points-amid-panic-selling",
+            "type": "media"
+          }
+        ]
       },
       "ticker": "FABL"
     },
@@ -1042,23 +1060,29 @@
       "symbol": "KOHE",
       "final_ai_score": 70.0,
       "briefing": {
-        "\u0679\u0627\u0631\u06af\u0679 \u0627\u0648\u0631 \u0679\u0627\u0626\u0645 \u0641\u0631\u06cc\u0645": "\u0679\u0627\u0626\u0645 \u0641\u0631\u06cc\u0645 2 \u0633\u06d2 20 \u062f\u0646 \u06c1\u06d2\u06d4 \u0645\u0648\u062c\u0648\u062f\u06c1 \u0642\u06cc\u0645\u062a 15.07 \u0631\u0648\u067e\u06d2 \u06c1\u06d2\u06d4 \u0679\u06cc\u06a9 \u067e\u0631\u0627\u0641\u0679 16.38 \u0631\u0648\u067e\u06d2 (EMA 100) \u0627\u0648\u0631 \u0627\u0633\u0679\u0627\u067e \u0644\u0627\u0633 14.50 \u0631\u0648\u067e\u06d2 \u067e\u0631 \u062a\u062c\u0648\u06cc\u0632 \u06a9\u06cc\u0627 \u06af\u06cc\u0627 \u06c1\u06d2\u06d4",
-        "\u0628\u0646\u06cc\u0627\u062f\u06cc \u0645\u0636\u0628\u0648\u0637\u06cc \u0627\u0648\u0631 \u062a\u062d\u0641\u0638": "P/E \u0631\u06cc\u0634\u0648 5.74 \u0627\u0648\u0631 \u0648\u06cc\u0644\u06cc\u0648 \u0627\u0633\u06a9\u0648\u0631 74.71 \u0628\u0646\u06cc\u0627\u062f\u06cc \u062a\u062d\u0641\u0638 \u0641\u0631\u0627\u06c1\u0645 \u06a9\u0631\u062a\u06d2 \u06c1\u06cc\u06ba\u060c \u062a\u0627\u06c1\u0645 12 \u06c1\u0641\u062a\u0648\u06ba \u06a9\u0627 \u0631\u06cc\u0679\u0631\u0646 \u0645\u0646\u0641\u06cc 4.56 \u0641\u06cc\u0635\u062f \u06c1\u06d2\u06d4",
-        "\u062a\u06a9\u0646\u06cc\u06a9\u06cc \u0628\u0631\u06cc\u06a9 \u0622\u0624\u0679": "\u0688\u06cc\u0644\u06cc RSI \u0628\u0631\u06cc\u06a9 \u0622\u0624\u0679 \u0638\u0627\u06c1\u0631 \u06a9\u0631 \u0631\u06c1\u0627 \u06c1\u06d2 \u0627\u0648\u0631 \u0627\u0633\u0679\u0627\u06a9 \u0633\u067e\u0648\u0631\u0679 \u0632\u0648\u0646 \u0645\u06cc\u06ba \u06c1\u06d2\u060c \u0645\u06af\u0631 \u0642\u06cc\u0645\u062a \u0627\u06c1\u0645 \u0645\u062a\u062d\u0631\u06a9 \u0627\u0648\u0633\u0637 EMA 20 (15.48) \u0633\u06d2 \u0646\u06cc\u0686\u06d2 \u06c1\u06d2\u06d4",
-        "\u062d\u0642\u06cc\u0642\u06cc \u0628\u0627\u0626\u0646\u06af \u0628\u0645\u0642\u0627\u0628\u0644\u06c1 \u0641\u06cc\u06a9 \u0628\u0627\u0626\u0646\u06af": "Volume is 79.34% below the 20-day average (today: 41867.0 shares; average: 182009.9 shares). \u0645\u0627\u0631\u06a9\u06cc\u0679 \u0645\u06cc\u06ba \u0648\u0627\u0644\u06cc\u0648\u0645 \u0627\u0646\u062a\u06c1\u0627\u0626\u06cc \u06a9\u0645 \u06c1\u06d2\u060c \u062c\u0633 \u06a9\u06cc \u0648\u062c\u06c1 \u0633\u06d2 \u0628\u0631\u06cc\u06a9 \u0622\u0624\u0679 \u06a9\u0648 \u0627\u062f\u0627\u0631\u06c1 \u062c\u0627\u062a\u06cc \u0633\u067e\u0648\u0631\u0679 \u062d\u0627\u0635\u0644 \u0646\u06c1\u06cc\u06ba\u06d4",
-        "\u0645\u0644\u06a9\u06cc \u0648 \u0639\u0627\u0644\u0645\u06cc \u0645\u0639\u0627\u0634\u06cc \u0645\u062d\u0631\u06a9\u0627\u062a": "\u0648\u0633\u06cc\u0639 \u062a\u0631 \u0627\u0642\u062a\u0635\u0627\u062f\u06cc \u063a\u06cc\u0631 \u06cc\u0642\u06cc\u0646\u06cc \u0627\u0648\u0631 \u062f\u0631\u0622\u0645\u062f\u06cc \u0644\u0627\u06af\u062a \u06a9\u06d2 \u062e\u062f\u0634\u0627\u062a \u0645\u0627\u0631\u06a9\u06cc\u0679 \u0633\u06cc\u0646\u0679\u06cc\u0645\u0646\u0679 \u06a9\u0648 \u0645\u062d\u062a\u0627\u0637 \u0631\u06a9\u06be\u06d2 \u06c1\u0648\u0626\u06d2 \u06c1\u06cc\u06ba\u06d4",
-        "\u0633\u067e\u0644\u0627\u0626\u06cc \u0686\u06cc\u0646 \u0645\u06cc\u06ba \u0645\u0642\u0627\u0645 \u0627\u0648\u0631 \u0627\u0635\u0644 \u0631\u06a9\u0627\u0648\u0679": "\u062f\u0633\u062a\u06cc\u0627\u0628 \u0688\u06cc\u0679\u0627 \u0645\u06cc\u06ba \u0633\u067e\u0644\u0627\u0626\u06cc \u0686\u06cc\u0646 \u06cc\u0627 \u067e\u0631\u0648\u0688\u06a9\u0634\u0646 \u0622\u0631\u0688\u0631\u0632 \u06a9\u06d2 \u06a9\u0648\u0626\u06cc \u0634\u0648\u0627\u06c1\u062f \u0641\u0631\u0627\u06c1\u0645 \u0646\u06c1\u06cc\u06ba \u06a9\u06cc\u06d2 \u06af\u0626\u06d2 (not applicable)\u06d4",
-        "\u062b\u0628\u0648\u062a \u0627\u0648\u0631 \u0627\u06af\u0644\u0627 \u0686\u06cc\u06a9": "\u0627\u06af\u0644\u0627 \u0686\u06cc\u06a9 \u0631\u0648\u0632\u0627\u0646\u06c1 \u0648\u0627\u0644\u06cc\u0648\u0645 \u06a9\u0627 182,000 \u0634\u06cc\u0626\u0631\u0632 \u06a9\u06d2 \u0627\u0648\u0633\u0637 \u0644\u06cc\u0648\u0644 \u0633\u06d2 \u062a\u062c\u0627\u0648\u0632 \u06a9\u0631\u0646\u0627 \u0627\u0648\u0631 15.48 \u0633\u06d2 \u0627\u0648\u067e\u0631 \u0628\u0631\u06cc\u06a9 \u0622\u0624\u0679 \u06c1\u06d2\u06d4",
-        "\u0645\u062e\u0627\u0644\u0641 \u062f\u0644\u06cc\u0644 \u0627\u0648\u0631 \u0641\u06cc\u0635\u0644\u06c1 \u0628\u062f\u0644\u0646\u06d2 \u06a9\u06cc \u0634\u0631\u0637": "\u0627\u06af\u0631 \u0627\u0633\u0679\u0627\u06a9 14.50 \u0631\u0648\u067e\u06d2 \u06a9\u06d2 \u0627\u0633\u0679\u0627\u067e \u0644\u0627\u0633 \u0644\u06cc\u0648\u0644 \u0633\u06d2 \u0646\u06cc\u0686\u06d2 \u06af\u0631\u062a\u0627 \u06c1\u06d2 \u06cc\u0627 \u0648\u0627\u0644\u06cc\u0648\u0645 \u0645\u0632\u06cc\u062f \u06af\u06be\u0679\u062a\u0627 \u06c1\u06d2 \u062a\u0648 \u0648\u0627\u0686 \u06a9\u0627 \u0641\u06cc\u0635\u0644\u06c1 \u0648\u0627\u067e\u0633 \u0644\u06cc\u0627 \u062c\u0627\u0626\u06d2 \u06af\u0627\u06d4"
+        "\u0679\u0627\u0631\u06af\u0679 \u0627\u0648\u0631 \u0679\u0627\u0626\u0645 \u0641\u0631\u06cc\u0645": "\u0679\u0627\u0626\u0645 \u0641\u0631\u06cc\u0645 2 \u0633\u06d2 20 \u062f\u0646 \u06c1\u06d2\u06d4 \u06a9\u0645 \u0644\u06cc\u06a9\u0648\u06cc\u0688\u06cc\u0679\u06cc \u06a9\u06d2 \u0628\u0627\u0639\u062b \u067e\u0648\u0632\u06cc\u0634\u0646 \u0644\u06cc\u0646\u06d2 \u0633\u06d2 \u06af\u0631\u06cc\u0632 \u06a9\u0631\u06cc\u06ba \u0627\u0648\u0631 \u0648\u0627\u0686 \u0644\u0633\u0679 \u067e\u0631 \u0631\u06a9\u06be\u06cc\u06ba\u06d4",
+        "\u0628\u0646\u06cc\u0627\u062f\u06cc \u0645\u0636\u0628\u0648\u0637\u06cc \u0627\u0648\u0631 \u062a\u062d\u0641\u0638": "\u067e\u06cc \u0627\u06cc (P/E) \u0631\u06cc\u0634\u0648 5.74 \u0627\u0648\u0631 \u0648\u06cc\u0644\u06cc\u0648 \u0627\u0633\u06a9\u0648\u0631 74.71 \u06a9\u06d2 \u0633\u0627\u062a\u06be \u0628\u0646\u06cc\u0627\u062f\u06cc \u062a\u062d\u0641\u0638 \u0645\u0636\u0628\u0648\u0637 \u062f\u06a9\u06be\u0627\u0626\u06cc \u062f\u06cc\u062a\u0627 \u06c1\u06d2\u06d4",
+        "\u062a\u06a9\u0646\u06cc\u06a9\u06cc \u0628\u0631\u06cc\u06a9 \u0622\u0624\u0679": "\u0642\u06cc\u0645\u062a 15.07 \u067e\u0631 \u0627\u067e\u0646\u06cc \u0633\u067e\u0648\u0631\u0679 \u067e\u0631 \u06c1\u06d2 \u0627\u0648\u0631 \u0622\u0631 \u0627\u06cc\u0633 \u0622\u0626\u06cc \u0628\u0631\u06cc\u06a9 \u0622\u0624\u0679 \u06a9\u06cc \u062d\u0627\u0644\u062a \u0645\u06cc\u06ba \u06c1\u06d2\u06d4",
+        "\u062d\u0642\u06cc\u0642\u06cc \u0628\u0627\u0626\u0646\u06af \u0628\u0645\u0642\u0627\u0628\u0644\u06c1 \u0641\u06cc\u06a9 \u0628\u0627\u0626\u0646\u06af": "Volume is 79.34% below the 20-day average (today: 41867.0 shares; average: 182009.9 shares)\u06d4 \u0648\u0627\u0644\u06cc\u0648\u0645 \u063a\u06cc\u0631 \u0645\u0639\u0645\u0648\u0644\u06cc \u062d\u062f \u062a\u06a9 \u06a9\u0645 \u06c1\u06d2\u060c \u0644\u06c1\u0670\u0630\u0627 \u0628\u0631\u06cc\u06a9 \u0622\u0624\u0679 \u06a9\u06cc \u062a\u0635\u062f\u06cc\u0642 \u0646\u06c1\u06cc\u06ba \u06c1\u0648 \u0633\u06a9\u06cc\u06d4",
+        "\u0645\u0644\u06a9\u06cc \u0648 \u0639\u0627\u0644\u0645\u06cc \u0645\u0639\u0627\u0634\u06cc \u0645\u062d\u0631\u06a9\u0627\u062a": "\u0645\u0627\u0631\u06a9\u06cc\u0679 \u0645\u06cc\u06ba \u0645\u062c\u0645\u0648\u0639\u06cc \u06af\u0631\u0627\u0648\u0679 \u0627\u0648\u0631 \u0628\u06cc\u0646 \u0627\u0644\u0627\u0642\u0648\u0627\u0645\u06cc \u0633\u0637\u062d \u067e\u0631 \u0645\u0627\u0644\u06cc\u0627\u062a\u06cc \u0633\u062e\u062a\u06cc \u06a9\u06cc \u0641\u0636\u0627 \u0633\u0631\u0645\u0627\u06cc\u06c1 \u06a9\u0627\u0631\u0648\u06ba \u06a9\u0648 \u0645\u062d\u062a\u0627\u0637 \u0631\u06a9\u06be\u06d2 \u06c1\u0648\u0626\u06d2 \u06c1\u06d2\u06d4",
+        "\u0633\u067e\u0644\u0627\u0626\u06cc \u0686\u06cc\u0646 \u0645\u06cc\u06ba \u0645\u0642\u0627\u0645 \u0627\u0648\u0631 \u0627\u0635\u0644 \u0631\u06a9\u0627\u0648\u0679": "\u062f\u0633\u062a\u06cc\u0627\u0628 \u0688\u06cc\u0679\u0627 \u0645\u06cc\u06ba \u0633\u067e\u0644\u0627\u0626\u06cc \u0686\u06cc\u0646 \u06cc\u0627 \u0622\u0631\u0688\u0631\u0632 \u06a9\u06cc \u062a\u0641\u0627\u0635\u06cc\u0644 \u0645\u0648\u062c\u0648\u062f \u0646\u06c1\u06cc\u06ba \u06c1\u06cc\u06ba (Not applicable)\u06d4",
+        "\u062b\u0628\u0648\u062a \u0627\u0648\u0631 \u0627\u06af\u0644\u0627 \u0686\u06cc\u06a9": "\u0627\u06af\u0644\u0627 \u0686\u06cc\u06a9 \u06cc\u06c1 \u06c1\u0648\u06af\u0627 \u06a9\u06c1 \u0622\u06cc\u0627 \u0648\u0627\u0644\u06cc\u0648\u0645 \u0645\u06cc\u06ba 182,000 \u0634\u06cc\u0626\u0631\u0632 \u06a9\u06cc \u0627\u0648\u0633\u0637 \u0633\u06d2 \u0632\u06cc\u0627\u062f\u06c1 \u0627\u0636\u0627\u0641\u06c1 \u062f\u06cc\u06a9\u06be\u0646\u06d2 \u06a9\u0648 \u0645\u0644\u062a\u0627 \u06c1\u06d2 \u06cc\u0627 \u0646\u06c1\u06cc\u06ba\u06d4",
+        "\u0645\u062e\u0627\u0644\u0641 \u062f\u0644\u06cc\u0644 \u0627\u0648\u0631 \u0641\u06cc\u0635\u0644\u06c1 \u0628\u062f\u0644\u0646\u06d2 \u06a9\u06cc \u0634\u0631\u0637": "14.50 \u06a9\u0627 \u0627\u0633\u0679\u0627\u067e \u0644\u0627\u0633 \u0679\u0648\u0679\u0646\u06d2 \u067e\u0631 \u06cc\u06c1 \u062a\u06a9\u0646\u06cc\u06a9\u06cc \u0633\u06cc\u0679 \u0627\u067e \u0645\u06a9\u0645\u0644 \u0628\u0627\u0637\u0644 \u062a\u0635\u0648\u0631 \u06c1\u0648\u06af\u0627\u06d4"
       },
       "evidence": {
-        "volume_ratio": 0.207,
+        "volume_ratio": 0.2066,
         "volume_average_shares": 182009.9,
         "volume_today_shares": 41867.0,
         "stop_loss": 14.5,
-        "take_profit": 16.38,
+        "take_profit": 16.2,
         "holding_days": "2-20",
-        "sources": []
+        "sources": [
+          {
+            "title": "Equities shed 3,875 points amid panic selling",
+            "url": "https://www.dawn.com/news/2049317/equities-shed-3875-points-amid-panic-selling",
+            "type": "media"
+          }
+        ]
       },
       "ticker": "KOHE"
     }
